@@ -16,11 +16,12 @@ navToggle.addEventListener("click",toggleNavbar);
 window.addEventListener("resize", () => {
   if(window.innerWidth > 768){
     mainContainer.classList.remove("add-overlay");
+  } else{
+    if(navLinks.classList.contains("open_navlinks")){
+      mainContainer.classList.add("add-overlay");
+    }
   }
 })
-
-
-
 
 
 const bookMark = document.querySelector(".bookmark");
@@ -186,24 +187,4 @@ leftItemBtn.forEach((itemBtn, itemIndex) => {
   })
 })
 
-
 document.getElementById("com-btn").addEventListener("click", closeComplete);
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-
-
-
-
