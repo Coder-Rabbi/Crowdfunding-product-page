@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+  <title>Frontend Mentor | Crowdfunding-product-page</title>
+</head>
+<body>
+  <div class="crowdfunding-container">
+
+    
+    <header class="header">
+      
+      <nav class="navbar ds-flex">
+        <div class="navbar_logo">
+          <img src="images/logo.svg" alt="Crowdfunding logo" class="logo">
+        </div>
+        
+        <ul class="navbar_links">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Discover</a></li>
+          <li><a href="#">Get Started</a></li>
+        </ul>
+        
+        <button class="navbar_toggle hidden" aria-label="Toggle menu">
+          <img src="images/icon-hamburger.svg" alt="icon-hamburger" class="menu-icon open">
+          <img src="images/icon-close-menu.svg" alt="icon-close-menu" class="menu-icon close" >
+        </button> 
+      </nav>
+
+    </header>
+
+
+    <main class="main-content">
+
+
+      <div class="intro content">
+
+        <div class="intro-info">
+          <img src="images/logo-mastercraft.svg" alt="logo-mastercraft" class="intro-logo">
+          <h1 class="first-heading">Mastercraft Bamboo Monitor Riser</h1>
+          <p class="text intro-text">A beautiful & handcrafted monitor stand to reduce neck and eye strain.</p>
+        </div>
+
+        <div class="bookmark-container ds-flex ">
+          <button class="btn" id="intro-btn" type="button">Back this project</button>
+          <div class="bookmark ds-flex">
+            <svg class="bookmark-icon" width="56" height="56" xmlns="http://www.w3.org/2000/svg"><g  fill-rule="evenodd"><circle cx="28" cy="28" r="28"/><path fill="#FFFFFF" d="M23 19v18l5-5.058L33 37V19z"/></g></svg>
+            <span class="bookmark-text">Bookmark</span>
+          </div>          
+        </div>
+
+      </div>
+
+
+      <div class="progress content">
+
+        <div class="progress-info">
+          <div class="backed">
+            <h2 class="progress-num backed-num">$<span>60,914</span></h2>
+            <p class="info">of $100,000 backed</p>
+          </div>
+
+          <div class="total-backers">
+            <span class="progress-num backers-num">5,007</span>
+            <p class="info">total backers</p>
+          </div>
+
+          <div class="day-left">
+            <span class="progress-num">56</span>
+            <p class="info">days left</p>
+          </div>
+        </div>
+
+        <div class="progress-bar">
+          <div class="bar"></div>
+        </div>
+
+      </div>
+
+
+      <div class="about content">
+
+        <div class="about-description">
+          <h2 class="about-title">About this project</h2>
+          <p class="text first_desc">
+            The Mastercraft Bamboo Monitor Riser is a sturdy and stylish platform that elevates your screen 
+            to a more comfortable viewing height. Placing your monitor at eye level has the potential to improve 
+            your posture and make you more comfortable while at work, helping you stay focused on the task at hand.
+          </p>
+          <p class="text">
+            Featuring artisan craftsmanship, the simplicity of design creates extra desk space below 
+            your computer to allow notepads, pens, and USB sticks to be stored under the stand.
+          </p>
+        </div>
+
+        <div class="pledge-wrapper">
+
+          <div class="pledge">
+            <div class="pledge-info">
+              <h3 class="pledge-title">Bamboo Stand</h3>
+              <p class="pledge_blue-text">Pledge $25 or more</p>
+            </div>
+            <p class="text pledge-text">
+              You get an ergonomic stand made of natural bamboo. You've helped us launch our 
+              promotional campaign, and you’ll be added to a special Backer member list.
+            </p>
+            <div class="pledge-button">
+              <div class="project_left ds-flex">
+                <span class="left pledge-left">101</span>
+                <p class="left-text">left</p>
+              </div>
+              <button class="btn pledge-btn" id="pledge-btn" type="button">Select Reward</button>
+            </div>
+          </div>
+
+          <div class="pledge">
+            <div class="pledge-info">
+              <h3 class="pledge-title">  Black Edition Stand</h3>
+              <p class="pledge_blue-text">Pledge $75 or more</p>
+            </div>
+            <p class="text pledge-text">
+              You get a Black Special Edition computer stand and a personal thank you. 
+              You’ll be added to our Backer member list. Shipping is included.
+            </p>
+            <div class="pledge-button">
+              <div class="project_left ds-flex">
+                <span class="left pledge-left">64</span> 
+                <p class="left-text">left</p>
+              </div>
+              <button class="btn pledge-btn" id="pledge-btn" type="button">Select Reward</button>
+            </div>
+          </div>          
+          
+          <div class="pledge">
+            <div class="pledge-info">
+              <h3 class="pledge-title">Mahogany Special Edition</h3>
+              <p class="pledge_blue-text">Pledge $200 or more</p>
+            </div>
+            <p class="text pledge-text">
+              You get two Special Edition Mahogany stands, a Backer T-Shirt, and a personal
+              thank you. You’ll be added to our Backer member list. Shipping is included.
+            </p>
+            <div class="pledge-button">
+              <div class="project_left ds-flex">
+                <span class="left pledge-left">2</span>
+                <p class="left-text">left</p>
+              </div>
+              <button class="btn pledge-btn" id="pledge-btn" type="button">Select Reward</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+  
+    
+    <footer>       
+
+      <div class="attribution">
+        Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>
+        Coded by <a href="https://github.com/Coder-Rabbi" target="_blank">Coder Rabbi</a>
+      </div>
+
+    </footer>
+
+
+    <div class="modal-container">
+      <div class="modal_pledge-wrapper absolute-section">
+        
+        <div class="modal-description">
+          <div class="desc-top ds-flex">
+            <h2 class="desc-title">Back this project</h2>
+            <img src="images/icon-close-modal.svg" alt="icon-close-modal" class="modal-close">
+          </div>
+          <p class="text first_desc">Want to support us in bringing Mastercraft Bamboo Monitor Riser out in the world?</p>
+        </div>
+
+        <div class="modal-pledge">
+          <div class="modal_show-aria">
+            <label class="radio-aria ds-flex">
+              <div class="radio-wrap">
+                <input type="radio" name="modal-select" id="radio">
+                <span class="custom-radio"></span>
+              </div>
+              <h3 class="modal_pledge-title">Pledge with no reward</h3>
+            </label>
+            <p class="text modal-text">  
+              Choose to support us without a reward if you simply believe in our project. As a backer, 
+              you will be signed up to receive product updates via email.
+            </p>
+          </div>
+          <div class="modal_hidden-aria">
+            <p class="modal_hidden-text">Enter your pledge</p>
+            <div class="modal_pledge-action ds-flex">
+              <div class="input-wrap">
+                <span class="dollar">$</span>
+                <input class="price no_reward-price" type="text" name="text" id="text" placeholder="0.00">
+              </div>
+              <button type="button" class="btn confirm-btn" id="no_reward-btn">Continue</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="modal-pledge modal_left-wrap">
+          <div class="modal_show-aria">
+            <label class="radio-aria ds-flex">
+              <div class="radio-wrap">
+                <input type="radio" name="modal-select" class="radio" id="radio">
+                <span class="custom-radio"></span>
+              </div>            
+              <div class="modal-info">
+                <h3 class="modal_pledge-title">Bamboo Stand</h3>
+                <p class="pledge_blue-text">Pledge $25 or more</p>
+              </div>
+            </label>
+            <p class="text modal-text">  
+              You get an ergonomic stand made of natural bamboo. You've helped us launch our 
+              promotional campaign, andyou’ll be added to a special Backer member list.
+            </p>
+            <div class="project_left ds-flex">
+              <span class="left modal_pledge-left">101</span>
+              <p class="left-text">left</p>
+            </div>
+          </div>
+          <div class="modal_hidden-aria hidden_aria">
+            <p class="modal_hidden-text">Enter your pledge</p>
+            <div class="modal_pledge-action ds-flex">
+              <div class="input-wrap">
+                <span class="dollar">$</span>
+                <input class="price bomboo_stand-price left-input" type="text" name="text" id="text" placeholder="0.00">
+              </div>
+              <button type="button" class="btn confirm-btn left_item-btn" id="modal_pledge-btn">Continue</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="modal-pledge modal_left-wrap">
+          <div class="modal_show-aria">
+            <label class="radio-aria ds-flex">
+              <div class="radio-wrap">
+                 <input type="radio" name="modal-select" class="radio" id="radio">
+                <span class="custom-radio"></span>
+              </div>
+              <div class="modal-info">
+                <h3 class="modal_pledge-title">Black Edition Stand</h3>
+                <p class="pledge_blue-text">Pledge $75 or more</p>
+              </div>
+            </label>
+            <p class="text modal-text">  
+              You get a Black Special Edition computer stand and a personal thank you. You’ll 
+              be added to our Backer member list. Shipping is included.
+  
+            </p>
+            <div class="project_left ds-flex">
+              <span class="left modal_pledge-left">64</span>
+              <p class="left-text">left</p>
+            </div>
+          </div>
+          <div class="modal_hidden-aria hidden_aria">
+            <p class="modal_hidden-text">Enter your pledge</p>
+            <div class="modal_pledge-action ds-flex">
+              <div class="input-wrap">
+                <span class="dollar">$</span>
+                <input class="price black_edition-price left-input" type="text" name="text" id="text" placeholder="0.00">
+              </div>
+              <button type="button" class="btn confirm-btn left_item-btn" id="modal_pledge-btn">Continue</button>
+            </div>
+          </div>
+        </div>        
+        
+        <div class="modal-pledge modal_left-wrap">
+          <div class="modal_show-aria">
+            <label class="radio-aria ds-flex">
+              <div class="radio-wrap">
+                <input type="radio" name="modal-select" class="radio" id="radio">
+                <span class="custom-radio"></span>
+              </div>
+              <div class="modal-info">
+                <h3 class="modal_pledge-title">Mahogany Special Edition</h3>
+                <p class="pledge_blue-text">Pledge $200 or more</p>
+              </div>
+            </label>
+            <p class="text modal-text">  
+              You get two Special Edition Mahogany stands, a Backer T-Shirt, and a personal thank you. 
+              You’ll be added to our Backer member list. Shipping is included.
+            </p>
+            <div class="project_left ds-flex">
+              <span class="left modal_pledge-left">2</span>
+              <p class="left-text">left</p>
+            </div>
+          </div>
+          <div class="modal_hidden-aria hidden_aria">
+            <p class="modal_hidden-text">Enter your pledge</p>
+            <div class="modal_pledge-action ds-flex">
+              <div class="input-wrap">
+                <span class="dollar">$</span>
+                <input class="price mahogany-price left-input" type="text" name="text" id="text" placeholder="0.00">
+              </div>
+              <button type="button" class="btn confirm-btn left_item-btn" id="modal_pledge-btn">Continue</button>
+            </div>
+          </div>
+        </div> 
+
+      </div>
+      
+      
+      <div class="completed-wrapper ds-flex absolute-section">
+        <img src="images/icon-check.svg" alt="check">
+        <h2 class="com-title">Thanks for your support!</h2>
+        <p class="text"> 
+          Your pledge brings us one step closer to sharing Mastercraft Bamboo Monitor Riser 
+          worldwide. You will get an email once our campaign is completed.
+        </p>
+        <button type="button" class="btn" id="com-btn">Got it!</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+@media (prefers-reduced-motion: reduce){
+    *{
+        transition: none;
+        scroll-behavior: auto;
+    }
+    html{
+        scroll-behavior: auto;
+    }
+}
+
+@media screen and (min-width: 23.438rem) {
+    .first-heading{
+        font-size: 1.6rem;
+    }
+    .intro-text{
+        font-size: 0.85rem;
+    }
+}
+
+@media screen and (min-width: 26.563rem) {
+    #intro-btn{
+        padding:1rem 2rem;
+    }
+    .text,.pledge-title,
+    .modal_pledge-title{
+        font-size: 1rem;
+    } 
+    .text,.dollar,#text,
+    #text::placeholder{
+        font-weight: var(--fwRegular);
+    }
+    .left{
+        font-size: 1.6rem;
+    }
+    .left-text,.modal_hidden-text,
+    .pledge_blue-text{
+        font-size: 0.938rem;
+    } 
+    .pledge-btn,.confirm-btn{
+        padding: 15px 25px;
+    }
+    .dollar{
+        font-size: 1.1rem;
+        left: 20px;
+    }
+    #text,.btn{
+        height: 45px;
+        border-radius: 2rem;
+    }
+    #text{
+        padding: 15px 40px;
+    }
+    #text,#text::placeholder{
+        font-size: 1rem;
+    }
+    .attribution{
+        font-size: 10px;
+    }
+}
+
+@media screen and (min-width: 48rem) {
+    .header{
+        background-image: url(/images/image-hero-desktop.jpg);
+    }
+    .hidden{
+        display: none;
+    }
+    .navbar{
+        padding: 1rem 0 0 0;
+        width: calc(100% - 4rem);
+        margin: 0 auto;
+    }
+    .navbar_links{
+        opacity: 1;
+        transform:translateX(0%);
+        background-color: transparent;
+        width: auto;
+        position: static;
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+    }
+    .navbar_links li a{
+        padding-block-end: 0;
+        font-size: 1rem;
+        color: var(--cl-natural-white);
+        font-weight: var(--fwRegular);
+        position: relative;
+        transition: color 0.3s ease;
+    }
+    .navbar_links li a:hover{
+        color: var(--cl-natural-bg);
+    }
+    .navbar_links li a::before{
+        content: "";
+        height: 1.5px;
+        width: 0;
+        position: absolute;
+        left: 0;
+        bottom: -5px;
+        background-color: var(--cl-natural-white);
+        transition: width 0.3s ease;
+    }
+    .navbar_links li a:hover::before{
+        width: 100%;
+    }
+    .intro-text{
+        margin-block: 1.5rem;
+    }
+    .bookmark-container{
+        justify-content: space-between;
+    }
+    .bookmark{
+        background-color: hsl(0, 2%, 92%);
+        border-radius: 30px;
+    }
+    .bookmark-text{
+        display: inline-block;
+        padding-inline: 1.5rem;
+        color: var(--cl-neutral-gray);
+        font-weight: var(--fwMedium);
+    }
+    .content, .modal_pledge-wrapper,
+    .completed-wrapper{
+        padding: 3rem 2rem;
+    }
+    .progress-info{
+        flex-direction: row;
+        gap: 4rem;
+    }
+    .progress-num{
+        font-size: 2.2rem;
+        padding-block-end: 3px;
+    }
+    .info{
+        font-size: 1rem;
+    }
+    .backed,.total-backers{
+        border-right: 1px solid hsl(0, 1%, 85%);
+        padding-inline-end: 4rem;
+    }
+    .info{
+        border-bottom: none;
+        padding-block-end: 2rem;
+    }
+    .content,.modal_pledge-wrapper{
+        width: 43rem;
+    }
+    .pledge-info,.pledge-button{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .modal_hidden-aria,
+    .radio-wrap,.modal-info{
+        display: flex;
+        align-items: center;
+    }
+    .modal_hidden-aria{
+        justify-content: space-between;
+        padding-block-start: 2rem;
+    }
+    .radio-wrap,.modal-info{
+        gap: 2rem;
+    }
+    .modal_left-wrap{
+        position: relative;
+    }
+    .modal-pledge .project_left{
+        position: absolute;
+        right: 1.5rem;
+        top: 1.5rem;
+    }
+    .completed-wrapper{
+        width: 32rem;
+    }
+    .progress,.about{
+        margin-inline: auto;
+    }   
+}
+
+@media screen and (min-width: 64rem) {
+    .navbar{
+        width: calc(100% - 8rem);
+    } 
+}
+
+@media screen and (min-width: 81.25rem){
+    .navbar{
+        padding: 2rem 0 0 0;
+        width: calc(100% - 12rem);
+    }   
+}
